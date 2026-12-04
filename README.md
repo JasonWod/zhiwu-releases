@@ -11,7 +11,7 @@
 每个 Release 附带 `SHA256SUMS.txt`。在 PowerShell 中：
 
 ```powershell
-Get-FileHash .\zhiwu-0.1.23-setup.exe -Algorithm SHA256
+Get-FileHash .\zhiwu-X.Y.Z-setup.exe -Algorithm SHA256
 ```
 
 与 `SHA256SUMS.txt` 中的哈希比对一致即为完整文件。
@@ -27,7 +27,7 @@ Get-FileHash .\zhiwu-0.1.23-setup.exe -Algorithm SHA256
 ```json
 {
   "version": "0.1.23",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.1.23/zhiwu-0.1.23-setup.exe",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.1.23/zhiwu-X.Y.Z-setup.exe",
   "notes": "更新说明",
   "publishedAt": "2026-01-01T00:00:00Z"
 }
