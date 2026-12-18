@@ -1,6 +1,7 @@
 {
-  "version": "0.2.6",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.6/zhiwu-0.2.6-setup.exe",
-  "notes": "v0.2.6",
-  "publishedAt": "2026-12-18T02:01:03.075Z"
+  "version": "0.2.7",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.7/zhiwu-0.2.7-setup.exe",
+  "notes": "织物 v0.2.7\n\n- 成稿和重新成稿前可填写写作方向，留空时由模型自由发挥。\n- 账号配色改为带色样的下拉列表，支持滚动和键盘选择。\n- 模型设置可保存多组服务商、地址和模型，切回时沿用对应密钥。\n- 今后有新版时菜单会显示红点，可在「关于织物」查看更新摘要，下载并确认安装。\n\nWindows x64 安装包未做代码签名。请先保存作品，再运行安装程序。",
+  "sha256": "5d79c0ef58b7d93c9f5e505efb42baa8e0bf46c0cf3bb6b9d82659114bef0c13",
+  "publishedAt": "2026-12-18T15:04:39.855Z"
 }
