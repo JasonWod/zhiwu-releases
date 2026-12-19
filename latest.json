@@ -1,7 +1,7 @@
 {
-  "version": "0.2.8",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.8/zhiwu-0.2.8-setup.exe",
-  "notes": "织物 v0.2.8\n\n- 修复应用内下载成功却提示失败的问题。已装 v0.2.7 的用户请在「关于织物」选择浏览器下载本次更新。\n- 包含成稿和重新成稿方向、账号配色下拉列表、模型配置切换，以及新版提醒和确认安装。\n\nWindows x64 安装包未做代码签名。请先保存作品，再运行安装程序。",
-  "sha256": "2cf648f9b1ea70286c3f841fa2bcbd34add7ac6bbeaafad5a91435d5bc05a7fa",
-  "publishedAt": "2026-12-18T15:13:59.678Z"
+  "version": "0.2.9",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.9/zhiwu-0.2.9-setup.exe",
+  "notes": "织物 v0.2.9\n\n- 新增免密钥模型体验和联网搜索。免费服务可能限流或暂停，图片复查有时不可用。请仅用公开资料体验，发布前核对来源、数字和图表。\n- 首次使用时可直接配置 DeepSeek。已保存模型分行显示，「菜单 → 帮助」提供模型与 Tavily 密钥配置、创作和升级说明。\n- 排版前可选小红书 3:4、视频号 9:16 或 6:7，也可自定义宽高比。预览、重排和导出沿用所选比例。\n\nWindows x64 安装包未做代码签名。请先保存作品。使用 v0.2.7 的用户请在「关于织物」选择「浏览器下载」。",
+  "sha256": "6ab06128d1eef3e5fdb79daa291f31b50c67aa4bfb477b5a5a1bc82d13c3cf6e",
+  "publishedAt": "2026-12-19T14:25:27.761Z"
 }
