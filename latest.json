@@ -1,7 +1,7 @@
 {
-  "version": "0.2.10",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.10/zhiwu-0.2.10-setup.exe",
-  "notes": "织物 v0.2.10\r\n\r\n- 重排失败时保留原图，并在运行记录中显示页号、张次、轮次和具体原因。\r\n- 加强单页重排与整期排版的几何检查，文字越界、互压、遮字等问题可更早发现并定位。\r\n- 账号可设置正文和标题字体，内置字体按实际文字分片，作品库只保存字体选择。\r\n- 离线回放可修复旧图中的部分标注重叠和底框溢出。\r\n\r\nWindows x64 安装包未签名。升级前请保存作品并退出正在运行的织物。",
-  "sha256": "c294a44dea94c566a48c243d1f801fd77240d79ba884889633f7be1db160cb43",
-  "publishedAt": "2026-12-20T03:36:42.564Z"
+  "version": "0.2.11",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.11/zhiwu-0.2.11-setup.exe",
+  "notes": "织物 v0.2.11\n\n- 研究使用账号定位选择切入角度。成稿使用你设置的账号名、定位和风格要求，旧研究报告中的账号与约束转述会被过滤。\n- 删除账号前显示将一并删除的作品期数。二次确认后，账号及名下作品一并删除。\n- 顶栏可以切换、删除作品或新建一期。删除作品需要二次确认。\n\nWindows x64 安装包未签名。升级前请保存作品并退出织物。",
+  "sha256": "7b3db3bcd7aab4b556791d18e88033d76bc41d1a3ad4e07512eca43d429f8d91",
+  "publishedAt": "2026-12-21T15:01:23.387Z"
 }
