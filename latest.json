@@ -1,7 +1,7 @@
 {
-  "version": "0.2.11",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.11/zhiwu-0.2.11-setup.exe",
-  "sha256": "543ae6f04de12d25a6406543e2ba381772a2c4b0e485f977e36433472b7b06d1",
-  "notes": "织物 v0.2.11\n\n- 顶栏可切换、新建和删除作品。列表更紧凑，悬停或聚焦时显示删除入口。\n- 账号管理底栏按钮保持单行。删除账号前提示受影响的作品，确认后一起删除。\n- 移除研究面板的账号资料回显。提示词单独标明账号名称，定位用于研究与成稿，补充写作要求用于成稿。\n\nWindows x64 安装包未签名。升级前请保存作品并退出织物。",
-  "publishedAt": "2026-12-21T15:25:56.994Z"
+  "version": "0.2.12",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.12/zhiwu-0.2.12-setup.exe",
+  "notes": "织物 v0.2.12\n\n- 首页和菜单增加「体验示例作品」。内置五页咖啡成本图文、稿件与演示数据，无需模型即可浏览、编辑、保存及导出。\n- 菜单增加「信息源配置」，可设置网站名称、域名、用途与启用状态。\n- 研究可选择全网搜索、优先指定网站或仅使用指定网站。本次配置随研究记录保留，仅指定模式会检查搜索结果和原文跳转的域名。\n\n示例数据为虚构。重新成稿和排版仍需模型服务。Windows x64 安装包未签名。",
+  "sha256": "b2b67f5b6efcdeaa8a15e6c5c2b14a13d9bbfd339182d6a49fa81ac7dad373b5",
+  "publishedAt": "2026-12-23T14:39:55.911Z"
 }
