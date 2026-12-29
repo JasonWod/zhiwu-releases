@@ -1,7 +1,7 @@
 {
-  "version": "0.2.13",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.13/zhiwu-0.2.13-setup.exe",
-  "sha256": "e3b8b8aa1e65e63dba5b4f6024ff183d8f68946500e0a8c6b34058f3a602ffee",
-  "notes": "织物 v0.2.13\n\n- 信息源配置分为网站、API 和数据库，可测试连接并预览数据。\n- 研究可选全网、优先指定或仅指定。AI 读取 API 或数据库前，每次研究确认一次。\n- 研究记录分别显示实际读取、最终报告引用和全网补充情况。\n\nWindows x64 安装包未签名。真实 API 和数据库请在配置界面分别测试。",
-  "publishedAt": "2026-12-26T05:59:33.511Z"
+  "version": "0.2.14",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.14/zhiwu-0.2.14-setup.exe",
+  "sha256": "05a607a006f75f24096ebd9dbaa0f408f6664799eb4a98f230873deb525fc516",
+  "notes": "织物 v0.2.14\n\n- 在研究阶段导入本地照片，按照片说明起草，定稿时直接复用；照片不会上传。\n- 照片可与文字、图表混合排版，也可铺满作背景。自动避让画面重点，也可手动框选。\n- 定稿和交付支持整页预览、缩略图翻页、放大与专注模式；修复整期 ZIP 和首次导出字体问题。\n- 本版不含动画。Windows x64 安装包未签名，首次安装可能出现 SmartScreen 提示。",
+  "publishedAt": "2026-12-29T15:50:01.269Z"
 }
