@@ -1,7 +1,7 @@
 {
-  "version": "0.2.14",
-  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.14/zhiwu-0.2.14-setup.exe",
-  "sha256": "05a607a006f75f24096ebd9dbaa0f408f6664799eb4a98f230873deb525fc516",
-  "notes": "织物 v0.2.14\n\n- 在研究阶段导入本地照片，按照片说明起草，定稿时直接复用；照片不会上传。\n- 照片可与文字、图表混合排版，也可铺满作背景。自动避让画面重点，也可手动框选。\n- 定稿和交付支持整页预览、缩略图翻页、放大与专注模式；修复整期 ZIP 和首次导出字体问题。\n- 本版不含动画。Windows x64 安装包未签名，首次安装可能出现 SmartScreen 提示。",
-  "publishedAt": "2026-12-29T15:50:01.269Z"
+  "version": "0.2.15",
+  "url": "https://github.com/JasonWod/zhiwu-releases/releases/download/v0.2.15/zhiwu-0.2.15-setup.exe",
+  "sha256": "8284e655816289feb1ebab871cdb2ccec1b27c1c8d04d63dd349ffc06b033ed6",
+  "notes": "织物 v0.2.15 · 新年快乐\n\n- 内置“经纬渲染引擎”，默认免费在本机排版。在定稿的「排版方式」中取消勾选，可继续用所选模型自由排版。\n- 整图背景更好地保留正文栏宽、字号和图表，改善长标题换行与行内强调的间距。\n- 2026 年 12 月 31 日至 2027 年 1 月 7 日，首页有一封写给创作者的新年笺。\n- 提供 Windows x64、Mac Apple 芯片及 Intel 安装包。Windows 未签名，macOS 为本地签名、未经公证。",
+  "publishedAt": "2026-12-31T05:17:53.107Z"
 }
